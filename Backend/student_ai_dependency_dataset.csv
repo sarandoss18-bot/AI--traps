@@ -1,0 +1,501 @@
+Student_ID,Age,Gender,Field_of_Study,Study_Hours_Per_Day,AI_Usage_Hours_Per_Day,AI_Purpose,AI_Dependency_Score,Task_Complexity_Delegated,Self_Reported_Learning_Rate,Cognitive_Effort_Score,Burnout_Symptom_Frequency,Sleep_Hours_Per_Night,Academic_Performance_GPA,AI_Usage_Type,Burnout_Risk_Level,Career_Risk_Level
+STU001,20,Non-binary,Medical,3.1,4.4,Code Generation,74,68,1,1,Frequently,4,2.04,Dependent,High,High
+STU002,19,Male,Computer Science,4.1,0.1,None,6,2,10,10,Sometimes,8,3.77,Non-User,Low,Low
+STU003,21,Male,Sciences,4.1,0.4,None,1,2,8,8,Frequently,8,2.92,Non-User,Medium,Low
+STU004,22,Female,Computer Science,5.9,1.2,Code Generation,38,34,10,6,Rarely,7,3.26,Smart User,Low,Low
+STU005,20,Female,Engineering,2.7,2.7,Research,46,20,8,6,Never,6,3.82,Smart User,Low,Low
+STU006,19,Male,Engineering,3.8,2.7,Research,31,23,9,7,Never,6,3.74,Smart User,Low,Low
+STU007,20,Non-binary,Business,3.8,0.5,None,6,3,7,8,Rarely,9,3.12,Non-User,Low,Low
+STU008,19,Non-binary,Computer Science,3.9,6.8,Solving Homework,88,93,1,2,Always,6,2.56,Dependent,High,High
+STU009,22,Male,Engineering,6.3,0.1,None,9,4,8,8,Rarely,9,3.86,Non-User,Low,Low
+STU010,20,Non-binary,Computer Science,5.6,1.9,Code Generation,24,32,9,9,Frequently,7,3.49,Smart User,Medium,Low
+STU011,19,Male,Business,5.3,2.0,Code Generation,42,35,8,7,Rarely,7,3.68,Smart User,Low,Low
+STU012,20,Female,Computer Science,3.4,5.5,Essay Writing,83,98,1,1,Frequently,6,3.08,Dependent,Medium,High
+STU013,23,Female,Arts,4.3,1.2,Research,24,10,9,7,Frequently,6,3.9,Smart User,Medium,Low
+STU014,18,Female,Computer Science,5.7,0.4,None,5,0,8,8,Rarely,6,3.52,Non-User,Low,Low
+STU015,20,Female,Computer Science,1.2,4.1,Essay Writing,95,93,3,2,Frequently,4,2.12,Dependent,High,High
+STU016,19,Female,Engineering,6.3,0.4,None,9,2,7,8,Sometimes,7,3.12,Non-User,Medium,Low
+STU017,18,Non-binary,Medical,2.4,5.7,Solving Homework,97,90,2,3,Sometimes,6,2.61,Dependent,Medium,High
+STU018,18,Non-binary,Sciences,3.1,5.8,Solving Homework,72,73,5,2,Always,4,2.1,Dependent,High,High
+STU019,22,Non-binary,Computer Science,3.5,1.1,Code Generation,47,35,7,7,Sometimes,7,3.37,Smart User,Medium,Low
+STU020,21,Male,Engineering,7.0,0.4,None,8,2,7,10,Rarely,7,2.91,Non-User,Low,Low
+STU021,20,Non-binary,Sciences,1.2,5.7,Essay Writing,79,94,1,1,Always,6,3.12,Dependent,High,High
+STU022,20,Male,Computer Science,2.6,5.0,Solving Homework,83,65,2,3,Always,4,2.62,Dependent,High,High
+STU023,21,Non-binary,Sciences,3.1,1.2,Exam Prep,49,35,7,7,Rarely,7,3.59,Smart User,Low,Low
+STU024,20,Female,Computer Science,7.6,0.5,None,1,0,9,9,Never,9,3.14,Non-User,Low,Low
+STU025,21,Non-binary,Engineering,3.3,2.9,Exam Prep,39,24,8,8,Never,6,3.66,Smart User,Low,Low
+STU026,20,Non-binary,Sciences,5.9,1.1,Research,21,27,8,6,Never,6,3.88,Smart User,Low,Low
+STU027,19,Male,Computer Science,3.0,6.4,Code Generation,95,76,5,2,Always,4,2.87,Dependent,High,High
+STU028,21,Female,Arts,1.8,6.6,Essay Writing,83,97,2,3,Always,7,2.18,Dependent,High,High
+STU029,20,Non-binary,Sciences,3.2,5.2,Essay Writing,97,97,1,4,Frequently,4,2.1,Dependent,High,High
+STU030,19,Male,Computer Science,3.5,2.0,Exam Prep,47,36,8,8,Sometimes,7,3.87,Smart User,Medium,Low
+STU031,18,Non-binary,Engineering,5.8,1.6,Code Generation,35,30,9,6,Never,6,3.41,Smart User,Low,Low
+STU032,20,Male,Medical,4.9,2.5,Code Generation,28,28,9,7,Rarely,7,3.6,Smart User,Low,Low
+STU033,21,Female,Engineering,1.0,7.6,Solving Homework,68,76,3,1,Always,5,2.89,Dependent,High,High
+STU034,19,Female,Engineering,2.8,1.3,Code Generation,36,22,7,6,Never,8,3.92,Smart User,Low,Low
+STU035,21,Non-binary,Engineering,3.2,0.0,None,3,2,9,8,Never,8,3.88,Non-User,Low,Low
+STU036,23,Male,Computer Science,6.9,0.4,None,2,1,6,9,Rarely,9,3.97,Non-User,Low,Low
+STU037,25,Non-binary,Computer Science,1.1,4.6,Solving Homework,95,99,2,4,Frequently,6,3.1,Dependent,Medium,High
+STU038,19,Female,Sciences,5.6,2.6,Exam Prep,44,18,7,9,Rarely,7,3.38,Smart User,Low,Low
+STU039,21,Female,Engineering,6.3,0.2,None,8,4,7,7,Sometimes,9,3.19,Non-User,Low,Low
+STU040,20,Male,Computer Science,7.7,0.5,None,2,3,9,9,Frequently,6,3.85,Non-User,High,Low
+STU041,21,Female,Computer Science,4.0,1.4,Code Generation,21,27,9,8,Rarely,8,3.29,Smart User,Low,Low
+STU042,19,Non-binary,Business,4.0,1.4,Code Generation,41,10,8,8,Frequently,8,3.94,Smart User,Medium,Low
+STU043,19,Non-binary,Engineering,6.3,0.2,None,8,3,8,9,Frequently,8,3.28,Non-User,Medium,Low
+STU044,23,Female,Computer Science,2.4,6.2,Solving Homework,79,97,2,3,Always,4,2.43,Dependent,High,High
+STU045,21,Male,Engineering,4.9,1.9,Code Generation,38,19,10,9,Sometimes,8,3.58,Smart User,Low,Low
+STU046,23,Non-binary,Business,5.4,1.3,Code Generation,28,29,9,6,Rarely,6,3.74,Smart User,Low,Low
+STU047,21,Male,Arts,2.6,7.2,Solving Homework,65,69,4,1,Frequently,5,3.01,Dependent,High,Medium
+STU048,18,Female,Computer Science,1.8,6.0,Solving Homework,70,87,1,4,Frequently,7,2.07,Dependent,Medium,High
+STU049,18,Male,Computer Science,4.3,7.7,Solving Homework,80,92,5,3,Never,7,2.86,Dependent,Low,High
+STU050,19,Non-binary,Engineering,2.6,7.6,Essay Writing,94,81,2,4,Always,5,3.18,Dependent,High,High
+STU051,19,Female,Sciences,5.0,2.5,Exam Prep,34,17,10,6,Rarely,6,3.42,Smart User,Low,Low
+STU052,21,Female,Business,1.2,7.6,Solving Homework,69,69,2,2,Frequently,7,2.46,Dependent,Medium,High
+STU053,18,Female,Engineering,4.2,1.8,Code Generation,44,21,7,9,Frequently,7,3.44,Smart User,Medium,Low
+STU054,20,Female,Arts,2.7,7.4,Solving Homework,83,89,5,2,Frequently,6,2.61,Dependent,Medium,High
+STU055,21,Male,Engineering,5.7,1.8,Research,40,22,8,9,Rarely,8,3.63,Smart User,Low,Low
+STU056,18,Female,Business,3.1,2.2,Exam Prep,20,29,8,9,Frequently,7,3.5,Smart User,Medium,Low
+STU057,24,Male,Arts,5.4,1.9,Research,42,21,10,8,Never,7,3.22,Smart User,Low,Low
+STU058,23,Non-binary,Engineering,4.3,4.2,Essay Writing,72,62,1,1,Always,5,3.17,Dependent,High,High
+STU059,22,Non-binary,Computer Science,4.9,1.3,Exam Prep,34,13,8,9,Rarely,7,3.33,Smart User,Low,Low
+STU060,19,Non-binary,Business,3.0,7.9,Solving Homework,69,92,3,1,Frequently,6,2.81,Dependent,Medium,High
+STU061,18,Female,Business,3.4,5.6,Essay Writing,71,83,2,1,Frequently,6,3.19,Dependent,Medium,High
+STU062,23,Non-binary,Sciences,1.2,7.2,Code Generation,92,73,4,3,Frequently,6,2.02,Dependent,Medium,High
+STU063,20,Female,Computer Science,2.5,7.3,Solving Homework,80,74,4,2,Always,6,2.86,Dependent,High,High
+STU064,22,Non-binary,Arts,5.5,2.5,Research,33,31,9,8,Rarely,6,3.42,Smart User,Low,Low
+STU065,22,Female,Business,2.7,5.0,Solving Homework,84,86,3,1,Always,6,2.25,Dependent,High,High
+STU066,20,Male,Engineering,5.8,0.2,None,2,1,10,9,Rarely,7,2.9,Non-User,Low,Low
+STU067,18,Non-binary,Engineering,5.3,1.8,Code Generation,42,30,10,9,Rarely,6,3.44,Smart User,Low,Low
+STU068,18,Female,Computer Science,2.5,6.8,Essay Writing,88,74,5,3,Sometimes,6,2.49,Dependent,Medium,High
+STU069,19,Female,Engineering,3.6,5.1,Essay Writing,73,88,3,1,Frequently,5,2.27,Dependent,High,High
+STU070,21,Non-binary,Computer Science,7.9,0.2,None,7,4,10,9,Rarely,7,3.16,Non-User,Medium,Low
+STU071,20,Female,Business,2.9,4.7,Research,89,65,1,1,Frequently,5,2.89,Dependent,High,High
+STU072,20,Female,Sciences,3.1,1.2,Code Generation,37,24,10,8,Rarely,6,3.4,Smart User,Low,Low
+STU073,18,Female,Computer Science,1.5,4.5,Solving Homework,79,62,1,2,Always,6,2.12,Dependent,High,High
+STU074,21,Male,Engineering,4.1,1.2,Code Generation,38,33,8,9,Rarely,7,3.44,Smart User,Low,Low
+STU075,20,Non-binary,Sciences,3.2,8.0,Essay Writing,84,62,1,2,Sometimes,6,2.92,Dependent,Medium,High
+STU076,24,Male,Sciences,3.5,1.5,Exam Prep,22,10,10,9,Rarely,6,3.43,Smart User,Low,Low
+STU077,20,Female,Computer Science,4.0,2.4,Research,22,17,9,7,Never,8,3.38,Smart User,Low,Low
+STU078,19,Male,Computer Science,6.0,0.5,None,8,0,7,9,Sometimes,8,3.33,Non-User,Low,Low
+STU079,21,Female,Engineering,5.2,0.3,None,6,4,10,10,Rarely,6,3.87,Non-User,Low,Low
+STU080,20,Non-binary,Computer Science,4.5,1.6,Code Generation,20,16,7,8,Rarely,6,3.58,Smart User,Low,Low
+STU081,21,Non-binary,Computer Science,4.1,1.9,Research,25,27,10,6,Rarely,7,3.47,Smart User,Low,Low
+STU082,22,Non-binary,Business,5.3,1.2,Code Generation,29,30,9,9,Never,8,3.23,Smart User,Low,Low
+STU083,21,Male,Computer Science,3.9,1.6,Exam Prep,23,33,7,9,Rarely,6,3.61,Smart User,Low,Low
+STU084,20,Non-binary,Business,5.7,2.5,Exam Prep,33,11,9,7,Rarely,7,3.9,Smart User,Low,Low
+STU085,24,Female,Engineering,2.9,4.5,Code Generation,86,69,2,3,Always,7,2.13,Dependent,High,High
+STU086,19,Male,Computer Science,5.5,0.2,None,1,4,9,9,Never,8,3.3,Non-User,Low,Low
+STU087,18,Female,Business,7.6,0.5,None,2,2,9,8,Rarely,7,3.84,Non-User,Medium,Low
+STU088,22,Female,Computer Science,2.0,7.1,Essay Writing,76,91,3,1,Sometimes,6,3.17,Dependent,Medium,High
+STU089,19,Non-binary,Business,2.2,8.0,Research,95,77,4,3,Frequently,7,2.64,Dependent,Medium,High
+STU090,22,Female,Computer Science,3.6,2.7,Research,27,21,10,6,Sometimes,7,3.76,Smart User,Medium,Low
+STU091,25,Female,Engineering,5.9,1.8,Research,43,29,8,9,Rarely,6,3.6,Smart User,Low,Low
+STU092,23,Non-binary,Arts,5.0,1.7,Code Generation,46,23,10,6,Sometimes,7,3.9,Smart User,Medium,Low
+STU093,22,Male,Computer Science,4.0,4.3,Essay Writing,76,87,1,3,Frequently,7,3.34,Dependent,Medium,High
+STU094,22,Non-binary,Engineering,3.2,6.9,Essay Writing,95,61,1,2,Sometimes,6,3.4,Dependent,Medium,High
+STU095,18,Non-binary,Arts,3.8,0.0,None,9,3,6,10,Rarely,8,3.88,Non-User,Low,Low
+STU096,24,Male,Medical,4.4,1.6,Code Generation,28,21,8,7,Rarely,8,3.75,Smart User,Low,Low
+STU097,20,Male,Computer Science,5.7,1.3,Research,38,21,8,9,Sometimes,6,3.39,Smart User,Medium,Low
+STU098,22,Non-binary,Sciences,6.4,0.1,None,2,0,9,9,Rarely,7,2.89,Non-User,Low,Low
+STU099,18,Female,Engineering,5.5,3.0,Exam Prep,39,22,9,9,Rarely,6,4.0,Smart User,Low,Low
+STU100,19,Female,Computer Science,4.4,4.4,Essay Writing,85,82,3,1,Frequently,7,2.38,Dependent,Medium,High
+STU101,19,Non-binary,Computer Science,3.7,7.5,Code Generation,99,96,4,3,Sometimes,5,2.85,Dependent,High,High
+STU102,22,Female,Sciences,7.5,0.1,None,1,1,7,7,Rarely,6,3.17,Non-User,Medium,Low
+STU103,25,Female,Engineering,5.1,1.1,Exam Prep,41,12,9,8,Frequently,6,3.36,Smart User,Medium,Low
+STU104,25,Non-binary,Sciences,5.7,2.8,Research,35,37,8,8,Never,7,3.97,Smart User,Low,Low
+STU105,22,Female,Business,5.1,2.5,Research,44,24,7,7,Frequently,6,3.89,Smart User,Medium,Low
+STU106,19,Non-binary,Engineering,3.5,0.3,None,3,4,10,9,Rarely,9,2.82,Non-User,Low,Low
+STU107,18,Non-binary,Computer Science,7.1,0.1,None,3,3,8,10,Rarely,8,2.93,Non-User,Low,Low
+STU108,21,Male,Business,3.3,5.9,Essay Writing,95,82,5,2,Sometimes,7,3.27,Dependent,Medium,High
+STU109,22,Female,Computer Science,1.4,6.6,Solving Homework,69,97,3,4,Rarely,5,3.24,Dependent,Medium,Medium
+STU110,24,Male,Computer Science,3.1,5.6,Essay Writing,88,89,5,4,Frequently,5,3.24,Dependent,High,Medium
+STU111,25,Non-binary,Computer Science,4.9,1.2,Exam Prep,38,38,9,6,Rarely,6,3.55,Smart User,Low,Low
+STU112,21,Male,Business,3.9,2.7,Code Generation,49,21,9,6,Rarely,6,3.97,Smart User,Low,Low
+STU113,21,Female,Arts,6.9,0.0,None,2,3,6,7,Never,7,3.99,Non-User,Low,Low
+STU114,24,Non-binary,Arts,5.2,1.4,Exam Prep,26,16,8,8,Rarely,8,3.2,Smart User,Low,Low
+STU115,19,Male,Computer Science,2.6,3.0,Code Generation,27,15,7,7,Rarely,6,3.67,Smart User,Low,Low
+STU116,18,Male,Medical,2.7,4.7,Solving Homework,69,76,1,1,Frequently,6,2.72,Dependent,Medium,High
+STU117,20,Male,Engineering,2.6,5.8,Solving Homework,98,61,5,3,Always,4,2.09,Dependent,High,High
+STU118,19,Female,Arts,4.1,7.4,Research,89,79,4,1,Frequently,6,2.85,Dependent,Medium,High
+STU119,21,Male,Engineering,4.5,4.5,Code Generation,87,81,3,4,Always,6,2.64,Dependent,High,High
+STU120,18,Non-binary,Computer Science,4.1,1.9,Exam Prep,23,29,8,9,Always,6,3.53,Smart User,High,Low
+STU121,19,Female,Business,5.8,1.8,Exam Prep,22,22,9,8,Frequently,8,3.94,Smart User,Medium,Low
+STU122,22,Male,Arts,4.4,1.2,Code Generation,22,12,9,7,Rarely,8,3.97,Smart User,Low,Low
+STU123,19,Non-binary,Computer Science,4.4,5.3,Solving Homework,79,94,4,1,Always,6,2.49,Dependent,High,High
+STU124,25,Non-binary,Medical,5.5,2.0,Code Generation,39,16,7,8,Sometimes,7,3.29,Smart User,Medium,Low
+STU125,24,Female,Arts,2.6,2.1,Research,45,39,7,8,Rarely,7,3.76,Smart User,Low,Low
+STU126,19,Female,Medical,1.2,7.7,Essay Writing,65,94,5,4,Frequently,4,2.13,Dependent,High,Medium
+STU127,21,Non-binary,Business,5.2,1.4,Research,33,14,9,8,Never,8,3.68,Smart User,Low,Low
+STU128,21,Male,Engineering,2.7,4.6,Code Generation,66,63,4,4,Frequently,7,2.58,Dependent,Medium,Medium
+STU129,22,Male,Business,2.7,2.5,Code Generation,30,13,10,8,Sometimes,7,3.99,Smart User,Medium,Low
+STU130,20,Male,Computer Science,4.4,0.0,None,3,1,7,9,Sometimes,6,2.81,Non-User,Medium,Low
+STU131,21,Non-binary,Sciences,3.9,1.9,Code Generation,31,31,9,6,Never,8,3.23,Smart User,Low,Low
+STU132,18,Male,Engineering,3.5,1.9,Code Generation,45,27,10,9,Rarely,7,3.22,Smart User,Low,Low
+STU133,23,Female,Engineering,4.0,1.3,Research,33,30,9,6,Rarely,6,3.39,Smart User,Low,Low
+STU134,21,Non-binary,Arts,2.2,5.6,Essay Writing,78,72,3,2,Always,5,2.11,Dependent,High,High
+STU135,20,Non-binary,Computer Science,3.3,1.2,Exam Prep,25,33,9,7,Rarely,6,3.4,Smart User,Low,Low
+STU136,20,Male,Business,5.1,2.2,Exam Prep,22,38,10,9,Never,8,3.56,Smart User,Low,Low
+STU137,19,Non-binary,Computer Science,4.0,2.3,Code Generation,29,39,9,7,Rarely,7,3.55,Smart User,Low,Low
+STU138,19,Female,Engineering,2.6,7.2,Code Generation,66,80,3,4,Frequently,4,2.52,Dependent,High,High
+STU139,21,Female,Computer Science,4.1,1.2,Code Generation,38,25,10,6,Never,8,3.72,Smart User,Low,Low
+STU140,19,Female,Computer Science,7.1,0.3,None,5,4,9,7,Never,8,3.98,Non-User,Low,Low
+STU141,20,Male,Computer Science,3.8,2.0,Code Generation,21,31,10,7,Rarely,7,3.51,Smart User,Low,Low
+STU142,18,Female,Sciences,1.3,6.7,Solving Homework,92,85,1,3,Rarely,7,2.4,Dependent,Low,High
+STU143,23,Non-binary,Medical,3.4,0.4,None,9,3,7,9,Never,7,3.9,Non-User,Low,Low
+STU144,22,Female,Sciences,4.5,2.9,Exam Prep,39,13,7,8,Never,8,3.83,Smart User,Low,Low
+STU145,20,Male,Engineering,2.8,6.7,Code Generation,99,96,1,4,Frequently,4,2.51,Dependent,High,High
+STU146,20,Male,Sciences,8.0,0.5,None,3,3,7,8,Never,7,2.89,Non-User,Low,Low
+STU147,21,Male,Arts,5.6,2.0,Exam Prep,45,36,7,8,Rarely,8,3.3,Smart User,Low,Low
+STU148,19,Female,Engineering,2.7,1.3,Code Generation,44,33,8,9,Rarely,7,3.74,Smart User,Low,Low
+STU149,20,Male,Computer Science,4.4,2.9,Code Generation,28,32,10,7,Rarely,7,3.97,Smart User,Low,Low
+STU150,19,Female,Arts,5.2,2.8,Code Generation,31,38,10,9,Rarely,7,3.6,Smart User,Low,Low
+STU151,22,Female,Engineering,3.3,0.5,None,8,4,7,9,Rarely,9,3.85,Non-User,Low,Low
+STU152,21,Non-binary,Sciences,5.2,2.9,Exam Prep,45,35,9,6,Never,7,3.56,Smart User,Low,Low
+STU153,19,Non-binary,Engineering,4.3,4.6,Essay Writing,68,96,4,3,Frequently,7,2.07,Dependent,Medium,High
+STU154,20,Non-binary,Medical,4.3,5.5,Essay Writing,99,74,1,3,Sometimes,6,3.11,Dependent,Medium,High
+STU155,19,Male,Computer Science,4.7,1.1,Code Generation,40,14,10,9,Never,6,3.22,Smart User,Low,Low
+STU156,19,Male,Computer Science,3.7,7.3,Code Generation,97,84,4,1,Sometimes,5,2.42,Dependent,High,High
+STU157,20,Male,Engineering,3.1,5.0,Code Generation,92,78,1,4,Sometimes,4,2.88,Dependent,High,High
+STU158,20,Non-binary,Medical,3.0,5.0,Solving Homework,75,60,3,2,Always,5,2.93,Dependent,High,High
+STU159,19,Male,Computer Science,2.4,6.1,Essay Writing,67,81,5,1,Always,7,2.06,Dependent,High,High
+STU160,21,Female,Business,3.3,3.0,Research,42,20,7,8,Sometimes,8,3.7,Smart User,Low,Low
+STU161,19,Non-binary,Engineering,5.4,2.5,Code Generation,24,20,9,7,Never,8,3.57,Smart User,Low,Low
+STU162,19,Non-binary,Business,3.5,2.0,Code Generation,44,11,10,6,Rarely,6,3.83,Smart User,Low,Low
+STU163,19,Male,Engineering,2.6,1.6,Code Generation,35,39,10,8,Rarely,8,3.35,Smart User,Low,Low
+STU164,19,Female,Computer Science,2.5,7.4,Solving Homework,95,73,1,3,Sometimes,7,3.04,Dependent,Medium,High
+STU165,22,Female,Computer Science,3.8,5.4,Solving Homework,82,79,5,3,Frequently,7,2.11,Dependent,Medium,High
+STU166,21,Non-binary,Engineering,4.8,3.0,Code Generation,36,19,7,8,Frequently,7,3.56,Smart User,Medium,Low
+STU167,22,Non-binary,Medical,6.1,0.2,None,6,1,6,9,Sometimes,9,3.13,Non-User,Low,Low
+STU168,23,Male,Computer Science,3.7,0.0,None,6,1,7,7,Sometimes,9,2.84,Non-User,Low,Low
+STU169,21,Male,Arts,6.0,0.1,None,6,1,10,7,Sometimes,9,3.94,Non-User,Low,Low
+STU170,19,Female,Computer Science,4.8,1.9,Exam Prep,37,25,10,8,Rarely,6,3.97,Smart User,Low,Low
+STU171,20,Male,Engineering,3.7,6.9,Essay Writing,83,96,1,3,Sometimes,7,2.3,Dependent,Medium,High
+STU172,22,Non-binary,Engineering,3.1,1.6,Code Generation,26,14,7,9,Rarely,8,3.56,Smart User,Low,Low
+STU173,21,Male,Engineering,5.5,2.6,Exam Prep,40,31,9,8,Rarely,8,3.77,Smart User,Low,Low
+STU174,20,Non-binary,Arts,1.8,6.6,Essay Writing,82,64,2,2,Always,7,2.04,Dependent,High,High
+STU175,21,Non-binary,Engineering,3.3,0.3,None,4,4,7,7,Sometimes,9,4.0,Non-User,Low,Low
+STU176,21,Non-binary,Engineering,4.4,5.9,Essay Writing,91,92,1,2,Always,4,2.63,Dependent,High,High
+STU177,19,Non-binary,Engineering,4.0,2.0,Research,46,33,8,7,Never,6,3.87,Smart User,Low,Low
+STU178,21,Non-binary,Sciences,4.3,4.6,Solving Homework,70,97,2,3,Sometimes,6,3.18,Dependent,Medium,High
+STU179,22,Female,Computer Science,2.8,4.8,Code Generation,74,85,5,1,Sometimes,5,2.83,Dependent,High,High
+STU180,20,Non-binary,Sciences,7.2,0.1,None,6,3,10,9,Never,6,3.79,Non-User,Low,Low
+STU181,21,Male,Sciences,3.2,4.3,Code Generation,91,70,2,4,Always,4,2.7,Dependent,High,High
+STU182,20,Non-binary,Computer Science,4.1,2.1,Code Generation,48,24,10,8,Frequently,8,3.25,Smart User,Medium,Low
+STU183,21,Female,Engineering,5.1,1.8,Exam Prep,26,28,9,8,Never,7,3.98,Smart User,Low,Low
+STU184,21,Male,Engineering,1.9,7.0,Code Generation,84,72,4,1,Rarely,5,2.2,Dependent,Medium,High
+STU185,23,Male,Medical,5.8,1.6,Research,45,22,8,8,Rarely,8,3.45,Smart User,Low,Low
+STU186,23,Male,Sciences,2.8,2.0,Exam Prep,34,36,10,6,Rarely,7,3.6,Smart User,Low,Low
+STU187,21,Male,Engineering,2.0,4.9,Essay Writing,66,71,5,4,Always,4,3.19,Dependent,High,Medium
+STU188,23,Female,Engineering,3.2,0.1,None,2,1,9,9,Always,6,3.48,Non-User,High,Low
+STU189,22,Male,Computer Science,3.9,5.5,Essay Writing,67,80,5,3,Always,4,2.18,Dependent,High,High
+STU190,20,Male,Business,4.6,1.8,Research,36,20,8,7,Never,7,3.6,Smart User,Low,Low
+STU191,20,Male,Sciences,3.7,0.0,None,7,4,10,10,Rarely,7,3.19,Non-User,Low,Low
+STU192,20,Non-binary,Engineering,2.8,5.3,Essay Writing,99,89,3,3,Sometimes,7,2.99,Dependent,Medium,High
+STU193,20,Female,Sciences,5.3,1.9,Code Generation,31,30,10,8,Never,8,3.9,Smart User,Low,Low
+STU194,20,Non-binary,Computer Science,4.5,1.1,Code Generation,27,29,8,6,Rarely,6,3.62,Smart User,Low,Low
+STU195,23,Non-binary,Engineering,3.2,2.2,Research,24,30,7,6,Never,7,3.45,Smart User,Low,Low
+STU196,21,Male,Computer Science,3.5,5.7,Solving Homework,79,90,4,1,Sometimes,5,2.79,Dependent,High,High
+STU197,20,Non-binary,Computer Science,2.9,5.9,Essay Writing,75,66,5,3,Frequently,6,2.85,Dependent,Medium,High
+STU198,21,Male,Computer Science,3.5,7.8,Essay Writing,84,68,3,3,Sometimes,7,2.44,Dependent,Medium,High
+STU199,23,Female,Computer Science,5.4,2.1,Code Generation,28,13,10,9,Rarely,6,3.43,Smart User,Low,Low
+STU200,21,Female,Computer Science,1.7,7.8,Solving Homework,77,77,3,4,Frequently,6,3.31,Dependent,Medium,High
+STU201,20,Non-binary,Engineering,4.8,1.5,Code Generation,38,27,8,6,Never,8,3.38,Smart User,Low,Low
+STU202,19,Male,Arts,4.4,4.2,Essay Writing,76,78,2,1,Frequently,5,2.57,Dependent,High,High
+STU203,21,Female,Engineering,6.2,0.2,None,1,4,8,9,Never,6,3.58,Non-User,Low,Low
+STU204,21,Male,Business,7.4,0.3,None,7,4,7,10,Never,7,3.92,Non-User,Low,Low
+STU205,19,Male,Business,3.0,0.5,None,3,2,8,7,Never,6,3.91,Non-User,Low,Low
+STU206,22,Female,Computer Science,2.0,5.1,Code Generation,84,79,2,4,Frequently,4,2.46,Dependent,High,High
+STU207,18,Non-binary,Computer Science,3.0,5.8,Essay Writing,90,60,3,3,Always,5,2.25,Dependent,High,High
+STU208,22,Non-binary,Engineering,4.4,7.6,Essay Writing,83,63,1,2,Sometimes,7,2.45,Dependent,Medium,High
+STU209,19,Male,Arts,4.5,0.0,None,3,2,8,9,Never,6,3.11,Non-User,Low,Low
+STU210,19,Female,Computer Science,4.9,2.4,Code Generation,40,23,8,9,Rarely,8,3.82,Smart User,Low,Low
+STU211,23,Non-binary,Sciences,3.0,1.2,Research,31,16,8,9,Rarely,8,3.99,Smart User,Low,Low
+STU212,20,Female,Business,4.9,1.8,Exam Prep,47,32,8,7,Rarely,8,3.9,Smart User,Low,Low
+STU213,20,Male,Business,5.4,2.1,Exam Prep,41,12,7,6,Rarely,8,3.36,Smart User,Low,Low
+STU214,24,Non-binary,Sciences,6.6,0.1,None,3,2,6,8,Sometimes,9,2.91,Non-User,Low,Low
+STU215,20,Non-binary,Arts,3.0,5.8,Essay Writing,80,80,4,1,Never,6,3.01,Dependent,Low,High
+STU216,19,Female,Engineering,2.2,5.0,Solving Homework,91,83,1,4,Frequently,4,2.76,Dependent,High,High
+STU217,19,Male,Arts,1.6,7.7,Solving Homework,99,78,3,4,Sometimes,5,3.07,Dependent,High,High
+STU218,19,Non-binary,Computer Science,2.3,6.6,Essay Writing,78,95,4,4,Sometimes,5,2.91,Dependent,High,High
+STU219,21,Female,Computer Science,5.1,1.2,Research,31,13,8,6,Sometimes,7,3.57,Smart User,Medium,Low
+STU220,19,Non-binary,Computer Science,4.7,0.3,None,5,4,7,10,Frequently,8,3.03,Non-User,Medium,Low
+STU221,23,Non-binary,Business,1.7,7.1,Solving Homework,93,76,1,2,Sometimes,4,2.83,Dependent,High,High
+STU222,23,Female,Engineering,4.0,2.2,Code Generation,46,17,7,9,Never,8,3.37,Smart User,Low,Low
+STU223,19,Male,Sciences,5.9,0.1,None,9,1,10,9,Rarely,8,3.08,Non-User,Low,Low
+STU224,19,Male,Engineering,4.7,3.0,Code Generation,26,19,7,7,Sometimes,7,3.64,Smart User,Medium,Low
+STU225,19,Male,Business,3.9,2.9,Exam Prep,40,33,9,9,Rarely,7,3.5,Smart User,Low,Low
+STU226,23,Non-binary,Sciences,4.5,1.9,Code Generation,29,31,10,6,Never,7,3.65,Smart User,Low,Low
+STU227,19,Male,Business,7.2,0.2,None,2,1,6,10,Rarely,6,3.44,Non-User,Medium,Low
+STU228,21,Male,Engineering,3.8,4.2,Essay Writing,88,84,1,2,Sometimes,5,2.67,Dependent,High,High
+STU229,18,Female,Sciences,5.7,1.6,Code Generation,26,15,7,9,Rarely,8,3.68,Smart User,Low,Low
+STU230,20,Male,Computer Science,2.9,5.6,Solving Homework,84,91,4,4,Frequently,6,2.43,Dependent,Medium,High
+STU231,21,Female,Computer Science,5.7,2.0,Code Generation,33,34,10,8,Never,7,3.45,Smart User,Low,Low
+STU232,23,Male,Computer Science,2.0,6.3,Solving Homework,90,60,5,4,Frequently,5,2.46,Dependent,High,High
+STU233,19,Female,Engineering,3.7,6.3,Solving Homework,82,86,3,3,Frequently,7,3.35,Dependent,Medium,High
+STU234,22,Non-binary,Business,3.5,7.0,Research,70,91,2,2,Sometimes,7,2.26,Dependent,Medium,High
+STU235,20,Non-binary,Computer Science,3.7,8.0,Solving Homework,83,93,1,1,Always,7,2.19,Dependent,High,High
+STU236,18,Non-binary,Sciences,1.2,4.9,Code Generation,70,68,4,3,Sometimes,7,2.92,Dependent,Medium,High
+STU237,21,Male,Arts,5.7,0.0,None,5,0,10,9,Rarely,8,2.82,Non-User,Low,Low
+STU238,19,Non-binary,Medical,1.7,6.7,Solving Homework,68,63,2,2,Always,6,3.14,Dependent,High,High
+STU239,20,Female,Arts,4.5,7.2,Essay Writing,78,76,5,2,Always,5,2.42,Dependent,High,High
+STU240,18,Male,Business,4.4,2.3,Exam Prep,42,12,10,9,Never,6,3.71,Smart User,Low,Low
+STU241,18,Non-binary,Business,5.6,1.3,Research,45,29,9,6,Sometimes,6,3.38,Smart User,Medium,Low
+STU242,18,Non-binary,Engineering,3.1,2.8,Research,28,37,9,6,Rarely,7,3.21,Smart User,Low,Low
+STU243,21,Male,Arts,3.0,6.3,Essay Writing,93,97,3,2,Never,7,2.95,Dependent,Low,High
+STU244,23,Non-binary,Computer Science,1.2,5.3,Code Generation,69,99,1,3,Frequently,7,2.33,Dependent,Medium,High
+STU245,23,Male,Sciences,3.2,5.4,Code Generation,98,75,3,1,Sometimes,7,2.69,Dependent,Medium,High
+STU246,22,Female,Engineering,5.2,2.1,Research,32,30,10,6,Sometimes,7,3.84,Smart User,Medium,Low
+STU247,25,Non-binary,Sciences,3.6,1.1,Research,24,31,8,9,Rarely,6,3.27,Smart User,Low,Low
+STU248,21,Female,Computer Science,5.2,0.2,None,7,0,6,8,Rarely,9,2.92,Non-User,Low,Low
+STU249,19,Male,Computer Science,3.5,1.7,Code Generation,37,33,10,6,Never,7,3.82,Smart User,Low,Low
+STU250,25,Non-binary,Engineering,3.0,2.8,Research,37,15,10,7,Never,7,3.41,Smart User,Low,Low
+STU251,24,Male,Sciences,4.8,0.0,None,4,2,9,7,Rarely,7,3.67,Non-User,Low,Low
+STU252,23,Female,Medical,3.7,2.2,Code Generation,33,14,7,9,Rarely,8,3.5,Smart User,Low,Low
+STU253,19,Female,Medical,3.6,1.9,Research,44,35,8,8,Frequently,8,3.36,Smart User,Medium,Low
+STU254,21,Female,Business,3.6,1.4,Research,49,18,10,7,Never,7,3.85,Smart User,Low,Low
+STU255,19,Female,Computer Science,5.8,1.7,Research,25,39,8,6,Rarely,7,3.95,Smart User,Low,Low
+STU256,18,Male,Medical,1.5,5.8,Essay Writing,94,62,4,4,Always,6,2.34,Dependent,High,High
+STU257,25,Non-binary,Computer Science,4.4,1.3,Research,43,12,10,9,Rarely,8,3.53,Smart User,Low,Low
+STU258,19,Male,Sciences,5.2,2.6,Research,41,34,7,6,Never,8,3.73,Smart User,Low,Low
+STU259,20,Male,Business,5.9,2.3,Code Generation,36,29,10,8,Never,7,3.28,Smart User,Low,Low
+STU260,23,Male,Computer Science,5.2,0.1,None,5,2,10,8,Sometimes,9,3.36,Non-User,Low,Low
+STU261,24,Non-binary,Arts,2.0,6.4,Solving Homework,70,99,4,1,Frequently,4,2.16,Dependent,High,High
+STU262,18,Non-binary,Engineering,4.2,1.3,Code Generation,30,33,10,8,Sometimes,7,3.78,Smart User,Medium,Low
+STU263,20,Female,Computer Science,4.8,1.6,Research,21,31,7,8,Never,8,3.84,Smart User,Low,Low
+STU264,22,Non-binary,Engineering,3.3,1.5,Code Generation,36,19,10,9,Sometimes,7,3.7,Smart User,Medium,Low
+STU265,20,Male,Business,4.6,2.3,Research,31,32,8,9,Rarely,7,3.2,Smart User,Low,Low
+STU266,23,Male,Sciences,2.3,4.8,Code Generation,93,62,1,2,Always,5,2.64,Dependent,High,High
+STU267,22,Female,Sciences,3.1,6.7,Essay Writing,83,85,5,4,Always,4,2.49,Dependent,High,High
+STU268,21,Female,Business,3.4,6.5,Essay Writing,89,71,5,1,Always,6,2.17,Dependent,High,High
+STU269,23,Female,Computer Science,3.0,4.5,Essay Writing,89,80,4,2,Rarely,7,2.26,Dependent,Low,High
+STU270,20,Non-binary,Sciences,3.5,2.1,Exam Prep,47,15,8,9,Sometimes,6,3.45,Smart User,Medium,Low
+STU271,22,Female,Engineering,4.0,0.3,None,8,4,9,8,Never,9,3.96,Non-User,Low,Low
+STU272,21,Non-binary,Medical,1.6,6.6,Essay Writing,88,76,4,4,Frequently,4,3.11,Dependent,High,Medium
+STU273,21,Male,Engineering,2.9,5.2,Essay Writing,72,71,4,4,Sometimes,4,2.8,Dependent,High,Medium
+STU274,22,Female,Engineering,4.5,7.1,Essay Writing,83,90,4,2,Frequently,4,3.03,Dependent,High,High
+STU275,21,Non-binary,Medical,4.7,0.4,None,2,4,9,9,Frequently,6,3.33,Non-User,Medium,Low
+STU276,21,Male,Computer Science,3.1,2.6,Research,26,32,9,9,Never,6,3.83,Smart User,Low,Low
+STU277,21,Male,Engineering,2.1,7.2,Code Generation,77,71,5,2,Never,6,2.41,Dependent,Low,High
+STU278,23,Female,Medical,4.4,7.8,Code Generation,99,87,1,2,Frequently,7,3.29,Dependent,Medium,High
+STU279,19,Female,Sciences,6.6,0.4,None,1,4,7,8,Never,7,3.71,Non-User,Low,Low
+STU280,20,Non-binary,Engineering,2.6,5.6,Solving Homework,85,70,4,4,Always,4,2.56,Dependent,High,High
+STU281,20,Non-binary,Computer Science,4.0,5.1,Essay Writing,80,79,5,1,Frequently,4,3.02,Dependent,High,High
+STU282,20,Female,Computer Science,1.8,6.5,Code Generation,77,62,5,4,Frequently,7,3.15,Dependent,Medium,Medium
+STU283,19,Female,Computer Science,3.8,5.1,Essay Writing,76,83,5,4,Always,4,2.06,Dependent,High,High
+STU284,19,Non-binary,Medical,4.1,2.6,Research,20,37,8,9,Rarely,7,3.36,Smart User,Low,Low
+STU285,24,Non-binary,Engineering,3.3,7.6,Code Generation,75,94,3,1,Sometimes,6,2.12,Dependent,Medium,High
+STU286,19,Non-binary,Medical,4.8,2.8,Code Generation,21,28,8,9,Sometimes,8,3.28,Smart User,Low,Low
+STU287,19,Male,Computer Science,3.0,0.2,None,1,1,9,7,Rarely,8,3.78,Non-User,Low,Low
+STU288,20,Female,Arts,3.6,2.4,Research,22,21,7,6,Frequently,7,3.31,Smart User,Medium,Low
+STU289,19,Male,Arts,2.5,6.6,Solving Homework,69,81,1,2,Always,5,2.88,Dependent,High,High
+STU290,22,Male,Business,7.5,0.5,None,6,2,7,7,Never,7,3.7,Non-User,Low,Low
+STU291,23,Non-binary,Business,2.0,6.9,Essay Writing,98,72,2,2,Sometimes,4,2.35,Dependent,High,High
+STU292,19,Non-binary,Business,3.2,2.2,Exam Prep,28,38,7,8,Never,8,3.61,Smart User,Low,Low
+STU293,20,Non-binary,Computer Science,3.9,1.8,Code Generation,21,36,8,9,Sometimes,6,3.6,Smart User,Medium,Low
+STU294,20,Non-binary,Engineering,3.7,0.0,None,8,0,8,9,Never,9,3.24,Non-User,Low,Low
+STU295,20,Non-binary,Engineering,1.0,4.7,Essay Writing,98,90,1,1,Frequently,5,2.06,Dependent,High,High
+STU296,21,Male,Arts,2.5,7.8,Essay Writing,82,85,5,4,Frequently,7,2.12,Dependent,Medium,High
+STU297,19,Non-binary,Computer Science,4.4,6.2,Solving Homework,74,72,5,2,Sometimes,5,2.75,Dependent,High,High
+STU298,20,Female,Business,1.2,6.3,Solving Homework,88,62,4,2,Never,4,3.29,Dependent,Medium,High
+STU299,20,Male,Engineering,3.1,0.2,None,6,1,7,7,Rarely,7,3.64,Non-User,Low,Low
+STU300,18,Male,Computer Science,3.8,2.0,Code Generation,35,33,9,7,Rarely,8,3.82,Smart User,Low,Low
+STU301,21,Female,Sciences,4.3,2.5,Code Generation,43,10,10,8,Never,7,3.77,Smart User,Low,Low
+STU302,19,Non-binary,Business,2.3,6.5,Essay Writing,80,74,4,2,Always,6,3.08,Dependent,High,High
+STU303,18,Non-binary,Engineering,1.9,6.7,Solving Homework,72,80,1,1,Always,7,2.51,Dependent,High,High
+STU304,21,Male,Sciences,3.6,1.4,Code Generation,36,37,10,7,Sometimes,7,3.93,Smart User,Medium,Low
+STU305,18,Female,Arts,3.3,1.5,Code Generation,37,13,7,7,Sometimes,8,3.99,Smart User,Low,Low
+STU306,20,Female,Business,2.8,1.1,Research,45,33,9,8,Sometimes,7,3.21,Smart User,Medium,Low
+STU307,18,Male,Computer Science,6.0,1.6,Code Generation,42,17,9,9,Sometimes,6,3.79,Smart User,Medium,Low
+STU308,19,Non-binary,Medical,4.4,2.5,Code Generation,24,37,7,7,Never,8,3.87,Smart User,Low,Low
+STU309,22,Male,Business,3.2,2.9,Code Generation,42,21,9,6,Rarely,6,3.54,Smart User,Low,Low
+STU310,21,Male,Computer Science,3.5,7.9,Solving Homework,89,63,2,4,Always,6,2.64,Dependent,High,High
+STU311,21,Non-binary,Computer Science,3.1,4.3,Solving Homework,82,85,4,1,Sometimes,4,2.61,Dependent,High,High
+STU312,18,Male,Computer Science,3.6,1.5,Exam Prep,45,37,10,8,Sometimes,7,3.39,Smart User,Medium,Low
+STU313,21,Male,Engineering,3.6,1.3,Code Generation,23,13,10,9,Always,6,3.63,Smart User,High,Low
+STU314,18,Male,Arts,5.4,1.9,Research,27,13,8,8,Rarely,8,3.68,Smart User,Low,Low
+STU315,21,Male,Engineering,2.8,7.3,Essay Writing,70,88,3,4,Always,6,2.36,Dependent,High,High
+STU316,20,Male,Computer Science,4.1,1.1,Exam Prep,45,26,8,6,Never,6,3.3,Smart User,Low,Low
+STU317,21,Male,Business,3.0,7.3,Essay Writing,69,92,3,1,Frequently,6,3.28,Dependent,Medium,High
+STU318,23,Male,Computer Science,5.7,1.0,Exam Prep,25,29,8,6,Never,7,3.3,Smart User,Low,Low
+STU319,22,Female,Engineering,3.8,1.1,Exam Prep,32,31,10,6,Rarely,7,3.34,Smart User,Low,Low
+STU320,20,Male,Engineering,4.8,2.8,Code Generation,28,36,7,7,Rarely,7,3.53,Smart User,Low,Low
+STU321,24,Non-binary,Computer Science,3.2,5.9,Solving Homework,74,65,2,2,Frequently,4,3.39,Dependent,High,High
+STU322,22,Non-binary,Computer Science,2.4,5.4,Code Generation,92,73,5,3,Frequently,5,2.04,Dependent,High,High
+STU323,19,Non-binary,Computer Science,5.9,1.4,Code Generation,21,39,9,7,Rarely,6,3.4,Smart User,Low,Low
+STU324,22,Male,Engineering,3.7,1.5,Research,21,39,8,9,Sometimes,6,3.34,Smart User,Medium,Low
+STU325,19,Non-binary,Computer Science,6.5,0.2,None,7,1,10,7,Sometimes,8,3.94,Non-User,Low,Low
+STU326,21,Non-binary,Engineering,1.6,4.6,Solving Homework,94,92,4,3,Always,4,2.13,Dependent,High,High
+STU327,21,Male,Arts,3.7,2.2,Code Generation,35,10,8,7,Never,6,3.94,Smart User,Low,Low
+STU328,19,Female,Computer Science,5.9,1.1,Exam Prep,37,37,7,8,Never,7,3.76,Smart User,Low,Low
+STU329,19,Non-binary,Engineering,3.8,5.6,Solving Homework,76,72,2,4,Sometimes,7,2.91,Dependent,Medium,High
+STU330,20,Male,Computer Science,4.1,0.4,None,5,4,10,9,Always,7,3.25,Non-User,High,Low
+STU331,24,Non-binary,Computer Science,4.0,6.8,Solving Homework,71,60,5,4,Frequently,4,2.25,Dependent,High,Medium
+STU332,22,Female,Engineering,3.7,2.8,Code Generation,26,26,10,7,Rarely,6,3.39,Smart User,Low,Low
+STU333,19,Female,Computer Science,2.5,1.3,Research,44,30,9,9,Never,6,3.4,Smart User,Low,Low
+STU334,21,Male,Medical,5.2,0.2,None,7,3,6,10,Rarely,9,3.96,Non-User,Low,Low
+STU335,20,Female,Arts,3.1,2.0,Research,30,21,10,7,Rarely,6,3.84,Smart User,Low,Low
+STU336,22,Male,Medical,4.1,5.2,Essay Writing,74,64,3,2,Frequently,5,3.02,Dependent,High,High
+STU337,21,Non-binary,Arts,4.0,2.9,Code Generation,30,39,10,6,Never,8,3.33,Smart User,Low,Low
+STU338,23,Female,Business,3.3,4.6,Essay Writing,76,98,4,3,Frequently,6,2.33,Dependent,Medium,High
+STU339,20,Male,Business,3.0,0.2,None,5,2,6,9,Rarely,6,3.15,Non-User,Low,Low
+STU340,25,Non-binary,Computer Science,4.4,6.5,Essay Writing,71,61,2,3,Sometimes,7,3.18,Dependent,Medium,High
+STU341,23,Female,Sciences,3.1,2.6,Research,34,29,7,9,Sometimes,7,3.5,Smart User,Medium,Low
+STU342,23,Female,Engineering,3.0,1.1,Research,33,16,9,6,Sometimes,8,3.73,Smart User,Low,Low
+STU343,22,Male,Sciences,5.4,2.3,Exam Prep,32,32,8,6,Sometimes,8,3.53,Smart User,Low,Low
+STU344,19,Non-binary,Engineering,4.5,0.3,None,9,2,7,10,Rarely,9,3.88,Non-User,Low,Low
+STU345,20,Non-binary,Engineering,1.4,4.1,Code Generation,96,92,5,2,Sometimes,7,2.24,Dependent,Medium,High
+STU346,20,Male,Computer Science,6.0,2.9,Code Generation,23,22,10,7,Never,8,3.32,Smart User,Low,Low
+STU347,21,Non-binary,Business,2.9,5.0,Essay Writing,96,62,4,4,Sometimes,6,2.73,Dependent,Medium,High
+STU348,22,Male,Engineering,3.0,2.6,Code Generation,37,33,7,9,Rarely,8,3.67,Smart User,Low,Low
+STU349,20,Male,Engineering,3.4,2.8,Code Generation,43,33,9,9,Rarely,8,3.59,Smart User,Low,Low
+STU350,22,Non-binary,Sciences,1.1,5.9,Solving Homework,74,65,5,4,Always,6,2.97,Dependent,High,Medium
+STU351,18,Male,Computer Science,7.1,0.4,None,9,4,6,9,Rarely,8,3.17,Non-User,Low,Low
+STU352,23,Female,Computer Science,4.4,7.4,Code Generation,68,94,2,3,Rarely,7,3.08,Dependent,Low,High
+STU353,23,Female,Engineering,4.1,0.1,None,4,3,7,10,Rarely,9,3.69,Non-User,Low,Low
+STU354,19,Non-binary,Computer Science,3.0,2.7,Exam Prep,35,14,9,9,Rarely,8,3.9,Smart User,Low,Low
+STU355,20,Male,Business,4.2,4.7,Essay Writing,94,69,4,1,Frequently,5,2.38,Dependent,High,High
+STU356,19,Female,Computer Science,2.7,6.0,Code Generation,97,87,2,3,Sometimes,7,2.25,Dependent,Medium,High
+STU357,20,Female,Sciences,4.4,0.3,None,3,0,8,7,Rarely,9,2.86,Non-User,Low,Low
+STU358,19,Non-binary,Medical,4.8,2.6,Code Generation,45,29,8,8,Sometimes,8,3.22,Smart User,Low,Low
+STU359,21,Non-binary,Computer Science,1.9,4.0,Solving Homework,87,84,1,2,Always,6,3.0,Dependent,High,High
+STU360,21,Non-binary,Sciences,1.8,6.6,Essay Writing,96,94,4,3,Sometimes,6,2.95,Dependent,Medium,High
+STU361,19,Non-binary,Business,3.5,1.8,Code Generation,20,39,9,8,Sometimes,6,3.59,Smart User,Medium,Low
+STU362,23,Female,Engineering,3.0,3.0,Research,29,18,9,7,Rarely,6,3.92,Smart User,Low,Low
+STU363,22,Non-binary,Engineering,1.9,5.6,Essay Writing,88,88,4,3,Rarely,7,2.57,Dependent,Low,High
+STU364,21,Non-binary,Engineering,4.9,1.1,Code Generation,49,34,9,7,Sometimes,8,3.83,Smart User,Low,Low
+STU365,22,Non-binary,Computer Science,4.5,0.2,None,3,0,10,8,Never,9,2.95,Non-User,Low,Low
+STU366,21,Female,Business,3.3,2.5,Exam Prep,42,15,9,6,Never,6,3.8,Smart User,Low,Low
+STU367,20,Female,Business,4.1,1.8,Research,31,27,10,6,Always,8,3.67,Smart User,Medium,Low
+STU368,19,Non-binary,Business,3.9,1.1,Code Generation,35,36,10,8,Rarely,6,3.31,Smart User,Low,Low
+STU369,21,Male,Business,4.0,5.4,Essay Writing,96,99,2,3,Sometimes,5,3.09,Dependent,High,High
+STU370,21,Female,Business,3.2,1.7,Code Generation,29,11,10,8,Never,6,3.66,Smart User,Low,Low
+STU371,18,Male,Arts,4.0,2.0,Code Generation,23,23,10,9,Rarely,7,3.51,Smart User,Low,Low
+STU372,19,Male,Engineering,3.1,0.3,None,7,4,8,8,Rarely,6,3.55,Non-User,Low,Low
+STU373,18,Male,Sciences,2.7,1.5,Research,29,13,9,7,Rarely,6,3.44,Smart User,Low,Low
+STU374,23,Female,Business,6.0,1.9,Exam Prep,37,20,8,8,Rarely,7,3.49,Smart User,Low,Low
+STU375,20,Male,Business,3.6,4.7,Solving Homework,65,68,2,2,Frequently,5,2.17,Dependent,High,High
+STU376,21,Non-binary,Engineering,6.0,0.3,None,0,4,8,7,Rarely,6,3.59,Non-User,Low,Low
+STU377,24,Non-binary,Computer Science,2.9,7.3,Solving Homework,89,76,4,1,Sometimes,7,2.98,Dependent,Medium,High
+STU378,20,Male,Computer Science,4.7,2.4,Research,20,22,7,8,Rarely,8,3.31,Smart User,Low,Low
+STU379,21,Male,Sciences,1.7,6.0,Code Generation,69,64,1,4,Frequently,5,3.09,Dependent,High,Medium
+STU380,20,Non-binary,Computer Science,4.2,7.9,Essay Writing,89,71,1,4,Always,7,2.46,Dependent,High,High
+STU381,20,Male,Arts,5.8,1.0,Code Generation,47,35,10,7,Rarely,8,3.26,Smart User,Low,Low
+STU382,18,Non-binary,Sciences,5.3,0.1,None,2,1,8,9,Sometimes,6,3.78,Non-User,Medium,Low
+STU383,22,Male,Sciences,3.5,0.4,None,3,3,9,7,Rarely,6,2.81,Non-User,Low,Low
+STU384,19,Male,Engineering,7.4,0.3,None,1,1,9,9,Always,6,3.25,Non-User,High,Low
+STU385,21,Female,Engineering,5.3,1.4,Code Generation,32,23,10,9,Rarely,8,3.91,Smart User,Low,Low
+STU386,20,Male,Arts,4.0,1.2,Exam Prep,41,39,8,6,Always,8,3.59,Smart User,Medium,Low
+STU387,22,Non-binary,Computer Science,4.0,6.7,Solving Homework,86,91,5,1,Sometimes,5,2.68,Dependent,High,High
+STU388,22,Female,Engineering,3.5,4.5,Essay Writing,80,62,3,1,Always,5,3.37,Dependent,High,High
+STU389,22,Non-binary,Sciences,4.8,2.7,Exam Prep,35,31,7,9,Never,6,3.59,Smart User,Low,Low
+STU390,20,Non-binary,Computer Science,1.0,6.7,Essay Writing,70,93,5,1,Frequently,5,2.71,Dependent,High,High
+STU391,24,Female,Business,4.4,7.4,Essay Writing,67,79,2,3,Always,4,2.71,Dependent,High,High
+STU392,23,Non-binary,Engineering,1.3,6.6,Essay Writing,93,63,4,4,Frequently,7,2.63,Dependent,Medium,High
+STU393,19,Male,Engineering,4.4,3.0,Code Generation,39,13,10,6,Rarely,6,3.86,Smart User,Low,Low
+STU394,18,Non-binary,Computer Science,6.3,0.5,None,6,4,10,8,Frequently,9,3.94,Non-User,Medium,Low
+STU395,20,Female,Medical,5.0,2.7,Code Generation,45,19,10,8,Rarely,6,3.28,Smart User,Low,Low
+STU396,20,Non-binary,Engineering,6.5,0.1,None,3,4,8,9,Rarely,6,3.88,Non-User,Low,Low
+STU397,19,Female,Business,1.7,4.6,Essay Writing,90,76,3,2,Rarely,7,2.3,Dependent,Low,High
+STU398,22,Male,Engineering,6.9,0.4,None,1,2,10,7,Always,9,3.35,Non-User,Medium,Low
+STU399,18,Non-binary,Business,3.9,7.8,Essay Writing,98,60,1,4,Rarely,7,3.29,Dependent,Low,High
+STU400,19,Male,Engineering,6.3,0.3,None,1,4,6,10,Rarely,8,3.4,Non-User,Low,Low
+STU401,18,Female,Engineering,4.4,5.7,Code Generation,97,90,3,4,Always,6,2.63,Dependent,High,High
+STU402,21,Male,Engineering,3.5,4.6,Code Generation,89,89,3,3,Frequently,5,2.28,Dependent,High,High
+STU403,20,Non-binary,Computer Science,3.5,6.9,Code Generation,77,86,2,3,Sometimes,6,2.79,Dependent,Medium,High
+STU404,19,Non-binary,Engineering,5.3,2.1,Exam Prep,41,30,9,9,Sometimes,8,3.29,Smart User,Low,Low
+STU405,22,Female,Computer Science,4.9,1.3,Code Generation,21,18,8,8,Never,6,3.87,Smart User,Low,Low
+STU406,19,Non-binary,Sciences,3.5,0.4,None,2,2,8,10,Rarely,7,3.69,Non-User,Low,Low
+STU407,19,Non-binary,Computer Science,5.7,1.8,Exam Prep,43,33,9,6,Sometimes,7,3.53,Smart User,Medium,Low
+STU408,24,Non-binary,Engineering,6.1,0.2,None,5,0,8,8,Rarely,9,3.8,Non-User,Low,Low
+STU409,20,Non-binary,Arts,6.9,0.4,None,6,3,10,8,Rarely,7,3.15,Non-User,Low,Low
+STU410,19,Male,Engineering,2.3,7.9,Solving Homework,71,66,5,1,Frequently,7,2.39,Dependent,Medium,High
+STU411,20,Female,Engineering,2.6,1.3,Research,45,10,10,7,Sometimes,7,3.68,Smart User,Medium,Low
+STU412,24,Non-binary,Sciences,5.2,2.2,Exam Prep,29,33,9,6,Rarely,7,3.62,Smart User,Low,Low
+STU413,20,Male,Computer Science,2.2,6.1,Code Generation,70,81,4,1,Rarely,5,2.93,Dependent,Medium,High
+STU414,23,Female,Engineering,1.4,5.4,Solving Homework,98,84,4,1,Frequently,6,2.62,Dependent,Medium,High
+STU415,23,Non-binary,Business,4.2,6.5,Essay Writing,73,61,3,4,Frequently,4,2.54,Dependent,High,High
+STU416,19,Non-binary,Sciences,4.2,2.4,Code Generation,47,34,9,9,Rarely,7,3.92,Smart User,Low,Low
+STU417,18,Male,Computer Science,3.2,5.3,Solving Homework,98,66,5,1,Sometimes,5,2.94,Dependent,High,High
+STU418,18,Male,Computer Science,3.6,7.5,Essay Writing,94,68,4,1,Always,5,2.03,Dependent,High,High
+STU419,20,Non-binary,Computer Science,4.5,1.7,Research,22,15,9,6,Rarely,6,3.93,Smart User,Low,Low
+STU420,19,Female,Computer Science,6.4,0.2,None,6,2,6,10,Rarely,6,3.57,Non-User,Low,Low
+STU421,22,Non-binary,Computer Science,7.6,0.0,None,7,0,6,9,Rarely,6,3.15,Non-User,Medium,Low
+STU422,24,Non-binary,Computer Science,3.9,5.2,Solving Homework,74,97,4,4,Frequently,4,2.66,Dependent,High,Medium
+STU423,20,Non-binary,Computer Science,7.8,0.1,None,7,3,10,9,Rarely,7,3.16,Non-User,Medium,Low
+STU424,22,Non-binary,Business,2.5,2.3,Code Generation,36,26,7,6,Never,8,3.52,Smart User,Low,Low
+STU425,24,Non-binary,Sciences,3.9,2.9,Research,26,32,9,7,Frequently,8,3.88,Smart User,Medium,Low
+STU426,21,Male,Business,3.3,4.6,Research,86,70,1,2,Always,4,3.19,Dependent,High,High
+STU427,19,Non-binary,Engineering,1.7,5.8,Code Generation,67,86,3,1,Sometimes,7,3.33,Dependent,Medium,High
+STU428,20,Female,Engineering,3.6,1.3,Research,27,18,7,7,Frequently,7,3.46,Smart User,Medium,Low
+STU429,19,Non-binary,Computer Science,3.1,1.6,Exam Prep,24,27,9,9,Rarely,7,3.4,Smart User,Low,Low
+STU430,19,Male,Sciences,4.1,6.8,Code Generation,80,93,2,3,Always,7,2.62,Dependent,High,High
+STU431,23,Female,Computer Science,4.1,5.9,Solving Homework,71,84,3,2,Frequently,5,2.37,Dependent,High,High
+STU432,22,Non-binary,Sciences,3.7,4.3,Solving Homework,96,93,1,4,Always,5,3.27,Dependent,High,High
+STU433,19,Non-binary,Engineering,1.8,5.0,Code Generation,81,91,3,4,Always,6,2.19,Dependent,High,High
+STU434,18,Non-binary,Computer Science,6.8,0.3,None,3,2,7,8,Sometimes,7,3.34,Non-User,Medium,Low
+STU435,22,Male,Computer Science,2.6,2.1,Exam Prep,39,39,10,8,Sometimes,7,3.39,Smart User,Medium,Low
+STU436,20,Female,Business,4.1,1.7,Code Generation,40,25,9,9,Rarely,7,3.91,Smart User,Low,Low
+STU437,21,Male,Business,3.0,7.9,Solving Homework,68,98,3,3,Always,5,2.53,Dependent,High,High
+STU438,19,Female,Engineering,4.9,0.2,None,6,4,10,9,Never,7,3.42,Non-User,Low,Low
+STU439,21,Female,Medical,5.5,0.4,None,3,3,10,7,Rarely,7,3.33,Non-User,Low,Low
+STU440,22,Male,Computer Science,4.6,1.2,Research,28,14,8,8,Rarely,6,3.73,Smart User,Low,Low
+STU441,19,Female,Engineering,3.1,7.2,Code Generation,68,87,4,2,Frequently,7,2.03,Dependent,Medium,High
+STU442,18,Male,Sciences,7.5,0.1,None,5,0,10,7,Sometimes,7,2.87,Non-User,Medium,Low
+STU443,19,Female,Medical,5.8,2.8,Exam Prep,48,27,7,8,Rarely,6,3.56,Smart User,Low,Low
+STU444,19,Female,Engineering,3.2,7.5,Solving Homework,72,76,2,2,Always,6,2.23,Dependent,High,High
+STU445,20,Non-binary,Engineering,1.5,5.4,Essay Writing,85,62,4,4,Always,4,2.28,Dependent,High,High
+STU446,21,Non-binary,Engineering,2.8,2.4,Research,38,15,7,6,Never,8,3.3,Smart User,Low,Low
+STU447,21,Non-binary,Engineering,2.3,6.2,Solving Homework,96,90,4,4,Sometimes,4,2.98,Dependent,High,High
+STU448,21,Female,Engineering,2.5,4.9,Essay Writing,92,75,5,1,Rarely,6,2.67,Dependent,Low,High
+STU449,21,Male,Business,3.2,2.8,Code Generation,28,36,10,8,Rarely,8,3.79,Smart User,Low,Low
+STU450,21,Male,Sciences,3.9,2.2,Code Generation,35,21,8,8,Sometimes,6,3.32,Smart User,Medium,Low
+STU451,20,Non-binary,Computer Science,6.1,0.3,None,2,2,10,9,Rarely,9,3.71,Non-User,Low,Low
+STU452,22,Female,Sciences,1.9,6.2,Code Generation,81,74,5,4,Frequently,6,2.81,Dependent,Medium,High
+STU453,20,Non-binary,Computer Science,5.2,1.8,Code Generation,45,29,8,9,Never,6,3.28,Smart User,Low,Low
+STU454,19,Non-binary,Business,2.4,5.6,Research,93,84,1,2,Always,4,3.13,Dependent,High,High
+STU455,21,Male,Engineering,1.3,5.9,Code Generation,80,62,2,3,Always,4,3.01,Dependent,High,High
+STU456,19,Female,Engineering,3.2,6.5,Code Generation,75,98,1,2,Sometimes,7,2.01,Dependent,Medium,High
+STU457,21,Non-binary,Business,4.9,2.9,Exam Prep,28,11,8,7,Rarely,7,3.39,Smart User,Low,Low
+STU458,20,Male,Computer Science,6.3,0.5,None,0,1,9,9,Sometimes,9,3.5,Non-User,Low,Low
+STU459,19,Non-binary,Engineering,3.7,1.0,Exam Prep,22,12,9,8,Rarely,7,3.38,Smart User,Low,Low
+STU460,20,Male,Arts,3.0,5.8,Essay Writing,85,70,4,1,Always,6,2.48,Dependent,High,High
+STU461,20,Male,Engineering,6.5,0.4,None,9,4,10,9,Never,9,3.48,Non-User,Low,Low
+STU462,21,Male,Engineering,2.9,2.5,Research,40,36,7,9,Sometimes,6,3.51,Smart User,Medium,Low
+STU463,19,Male,Business,6.5,0.3,None,2,1,8,7,Sometimes,8,3.1,Non-User,Low,Low
+STU464,21,Male,Medical,5.4,0.2,None,7,1,10,8,Never,8,3.06,Non-User,Low,Low
+STU465,19,Non-binary,Computer Science,3.3,1.5,Exam Prep,40,37,10,7,Never,6,3.9,Smart User,Low,Low
+STU466,19,Male,Sciences,5.7,1.5,Code Generation,45,20,7,6,Sometimes,8,3.96,Smart User,Low,Low
+STU467,18,Female,Engineering,4.9,0.3,None,7,2,6,10,Never,8,3.39,Non-User,Low,Low
+STU468,23,Non-binary,Computer Science,3.3,2.7,Code Generation,25,32,9,9,Rarely,8,3.3,Smart User,Low,Low
+STU469,23,Non-binary,Computer Science,4.0,7.2,Essay Writing,97,61,3,4,Always,5,2.64,Dependent,High,High
+STU470,21,Male,Medical,4.9,0.3,None,4,3,6,8,Rarely,6,3.19,Non-User,Low,Low
+STU471,19,Non-binary,Sciences,2.3,7.4,Solving Homework,84,69,4,3,Sometimes,7,2.59,Dependent,Medium,High
+STU472,21,Female,Computer Science,4.5,2.4,Code Generation,30,22,10,7,Frequently,8,3.75,Smart User,Medium,Low
+STU473,21,Male,Engineering,3.7,0.4,None,8,2,9,8,Never,7,3.37,Non-User,Low,Low
+STU474,19,Male,Computer Science,3.7,4.7,Essay Writing,69,95,5,3,Frequently,6,2.35,Dependent,Medium,High
+STU475,20,Non-binary,Computer Science,3.9,4.2,Solving Homework,89,62,3,4,Always,4,2.63,Dependent,High,High
+STU476,18,Female,Sciences,2.6,1.5,Research,36,37,9,8,Never,6,3.48,Smart User,Low,Low
+STU477,20,Non-binary,Engineering,3.7,2.9,Exam Prep,37,29,8,8,Sometimes,8,3.61,Smart User,Low,Low
+STU478,21,Non-binary,Engineering,4.7,1.9,Research,31,18,8,7,Rarely,7,3.54,Smart User,Low,Low
+STU479,18,Non-binary,Engineering,3.3,6.3,Solving Homework,67,73,3,3,Frequently,6,2.85,Dependent,Medium,High
+STU480,18,Female,Sciences,3.1,1.5,Research,43,38,10,9,Rarely,6,3.3,Smart User,Low,Low
+STU481,19,Male,Engineering,1.4,6.6,Code Generation,89,63,2,4,Frequently,4,3.31,Dependent,High,High
+STU482,19,Female,Arts,1.9,6.2,Research,91,80,1,1,Frequently,5,2.12,Dependent,High,High
+STU483,20,Female,Medical,2.8,5.2,Solving Homework,90,77,2,2,Rarely,5,2.04,Dependent,Medium,High
+STU484,18,Non-binary,Engineering,2.9,5.4,Essay Writing,95,78,5,3,Frequently,5,3.36,Dependent,High,High
+STU485,20,Non-binary,Computer Science,2.8,6.2,Code Generation,85,85,5,4,Always,6,3.27,Dependent,High,Medium
+STU486,20,Female,Sciences,2.1,6.2,Solving Homework,80,74,3,2,Frequently,4,2.73,Dependent,High,High
+STU487,20,Male,Computer Science,2.0,5.4,Essay Writing,83,87,4,4,Frequently,7,3.12,Dependent,Medium,Medium
+STU488,21,Non-binary,Sciences,3.4,1.5,Code Generation,36,15,10,9,Frequently,8,3.79,Smart User,Medium,Low
+STU489,20,Female,Computer Science,2.0,7.3,Solving Homework,74,76,2,3,Frequently,6,2.58,Dependent,Medium,High
+STU490,20,Male,Arts,3.5,4.7,Essay Writing,68,78,4,3,Always,7,2.26,Dependent,High,High
+STU491,19,Male,Computer Science,2.9,1.3,Exam Prep,20,39,9,8,Rarely,7,3.78,Smart User,Low,Low
+STU492,19,Male,Engineering,4.5,4.4,Solving Homework,82,73,3,4,Rarely,7,2.98,Dependent,Low,High
+STU493,23,Male,Sciences,3.1,1.7,Code Generation,21,33,7,9,Frequently,7,3.85,Smart User,Medium,Low
+STU494,20,Male,Medical,3.6,4.5,Code Generation,73,90,4,2,Frequently,4,2.28,Dependent,High,High
+STU495,19,Non-binary,Arts,5.8,2.5,Exam Prep,39,16,10,8,Never,6,3.7,Smart User,Low,Low
+STU496,18,Male,Business,3.8,2.5,Exam Prep,35,17,9,7,Sometimes,6,3.89,Smart User,Medium,Low
+STU497,23,Male,Computer Science,3.0,7.9,Solving Homework,87,72,2,3,Sometimes,7,3.1,Dependent,Medium,High
+STU498,22,Male,Sciences,5.2,2.9,Exam Prep,43,24,8,8,Sometimes,6,3.33,Smart User,Medium,Low
+STU499,20,Male,Engineering,2.2,6.7,Essay Writing,97,99,1,1,Frequently,5,2.98,Dependent,High,High
+STU500,20,Male,Engineering,3.6,4.5,Solving Homework,76,82,3,4,Frequently,4,2.96,Dependent,High,High
